@@ -17,8 +17,6 @@ import pytest
 
 import cipher_workstation as cw
 
-# Long passage for testing. The Vigenere cracker relies on frequency statistics,
-# so its tests need plenty of ciphertext.
 PLAINTEXT = (
     "The mission of the United States Coast Guard Academy is to graduate "
     "young men and women with sound bodies, stout hearts, and alert minds, "
@@ -35,9 +33,6 @@ def only_letters(text):
     return "".join(char for char in text.upper() if char in string.ascii_letters)
 
 
-# This custom function is designed to work around input()
-# so that I can run tests easily.
-# https://docs.pytest.org/en/stable/how-to/monkeypatch.html
 def feed(monkeypatch, responses):
     """Make builtins.input() return each item of responses in turn."""
     answers = iter(responses)

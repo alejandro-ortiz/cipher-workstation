@@ -6,17 +6,6 @@ This is a command line program with menus that lets you encrypt, decrypt, and
 crack two old ciphers, Caesar and Vigenere. Cracking is when you get the key back
 from the encrypted text without anyone telling you what the key was.
 
-## Notes from me
-
-In this program you will find much of what we taught in class. However, there is
-also a lot that I learned before coming here and from self study, the book
-"The Pragmatic Programmer", test driven development principles, Exercism's python
-course, previous programming/python courses on Udemy, and the programming practices
-I learned when I was first taught to program by my dad (a software engineer).
-
-Please let me know if you have any questions or would like me to explain the
-reasoning behind any of my decisions.
-
 ## Files
 
 `cipher_workstation.py` - The program itself. Uses only the Python standard library.
