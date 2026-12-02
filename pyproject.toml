@@ -1,0 +1,24 @@
+# Tooling configuration for cipher_workstation.
+# cipher_workstation.py uses only the Python standard library.
+# pytest and ruff are used for the separate test file and for linting.
+
+[tool.pytest.ini_options]
+python_files = ["test_cipher_workstation.py"]
+
+[tool.ruff]
+target-version = "py310"
+# Standard practice to keep lines less than 88 characters.
+line-length = 88
+
+[tool.ruff.lint]
+# Common rules I used in previous projects.
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "W",   # pycodestyle warnings
+    "I",   # import order
+    "UP",  # modern Python syntax
+    "B",   # likely bugs
+    "SIM", # simplifications
+    "RUF", # Ruff-specific checks
+]
